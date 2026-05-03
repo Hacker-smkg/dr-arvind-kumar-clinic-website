@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dr. Arvind Kumar Clinic | Diabetes &amp; Endocrine Care | Kalyani, West Bengal</title>
+    <meta name="description" content="Dr. Arvind Kumar Clinic in Kalyani, Nadia — advanced diabetes, thyroid, and metabolic care. Speaker at American Diabetes Association 85. Book a consultation.">
+    <meta property="og:title" content="Dr. Arvind Kumar Clinic | Diabetes &amp; Endocrine Care">
+    <meta property="og:description" content="Evidence-based diabetes and endocrine care in Kalyani, West Bengal. Navigate via Google Maps or request an appointment.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="assets/dr-arvind-kumar-clinic-hero.png">
+    <meta name="theme-color" content="#7c3aed">
+
+    <!-- Fonts: Montserrat for Headings, Inter for Body -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#7c3aed',
+                        secondary: '#134e4a',
+                        dark: '#0f172a',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['Montserrat', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .service-card:hover { transform: translateY(-8px); }
+    </style>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "MedicalClinic",
+        "name": "Dr. Arvind Kumar Clinic",
+        "description": "Diabetes, thyroid, and metabolic syndrome care in Kalyani, West Bengal.",
+        "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Kalyani",
+            "addressRegion": "West Bengal",
+            "postalCode": "741251",
+            "addressCountry": "IN"
+        },
+        "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": 22.9684336,
+            "longitude": 88.4651109
+        },
+        "hasMap": "https://maps.app.goo.gl/Khgrrf8i9qUHMy4q7"
+    }
+    </script>
+</head>
+<body id="top" class="bg-slate-50 text-slate-900 antialiased">
+
+    <!-- TOP CONTACT BAR -->
+    <div class="bg-primary text-white text-[11px] font-bold py-2">
+        <div class="container mx-auto px-6 flex flex-col sm:flex-row sm:justify-between sm:items-center gap-2 max-w-7xl">
+            <div class="flex flex-wrap gap-x-6 gap-y-1 justify-center sm:justify-start">
+                <span><i class="fa-solid fa-clock mr-2" aria-hidden="true"></i> Mon - Sat: 10:00 AM - 8:00 PM</span>
+                <span class="hidden sm:inline"><i class="fa-solid fa-location-dot mr-2" aria-hidden="true"></i> Kalyani, Nadia, WB 741251</span>
+            </div>
+            <div class="flex gap-4 items-center justify-center sm:justify-end">
+                <a href="https://maps.app.goo.gl/Khgrrf8i9qUHMy4q7" target="_blank" rel="noopener noreferrer" class="hover:text-slate-200 underline-offset-2 hover:underline">Google Maps</a>
+                <a href="#" class="hover:text-slate-200" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#" class="hover:text-slate-200" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- NAVBAR -->
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center max-w-7xl">
+            <a href="#top" class="flex items-center gap-3 text-left">
+                <div class="bg-primary p-2.5 rounded-lg text-white" aria-hidden="true">
+                    <i class="fa-solid fa-droplet text-xl"></i>
+                </div>
+                <div class="font-heading font-extrabold text-lg lg:text-xl text-secondary leading-none">
+                    DR. ARVIND KUMAR<br>
+                    <span class="text-[10px] text-primary tracking-[0.15em] font-sans uppercase">Diabetes &amp; Endocrine Care</span>
+                </div>
+            </a>
+            <nav class="hidden lg:flex gap-8 font-bold text-[11px] uppercase tracking-widest text-slate-500 items-center" aria-label="Primary">
+                <a href="#top" class="hover:text-primary transition">Home</a>
+                <a href="#about" class="hover:text-primary transition">About</a>
+                <a href="#services" class="hover:text-primary transition">Services</a>
+                <a href="#clinic" class="hover:text-primary transition">Location</a>
+                <a href="#contact" class="bg-primary text-white px-6 py-2.5 rounded-full shadow-lg hover:bg-secondary transition-all">Book Visit</a>
+            </nav>
+            <button type="button" id="nav-toggle" class="lg:hidden text-secondary text-2xl p-2 rounded-lg hover:bg-slate-100" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+        <div id="mobile-nav" class="hidden lg:hidden border-t border-slate-100 bg-white px-6 py-4">
+            <nav class="flex flex-col gap-4 font-bold text-sm uppercase tracking-widest text-slate-600" aria-label="Mobile">
+                <a href="#top" class="mobile-nav-link py-2 border-b border-slate-100 hover:text-primary">Home</a>
+                <a href="#about" class="mobile-nav-link py-2 border-b border-slate-100 hover:text-primary">About</a>
+                <a href="#services" class="mobile-nav-link py-2 border-b border-slate-100 hover:text-primary">Services</a>
+                <a href="#clinic" class="mobile-nav-link py-2 border-b border-slate-100 hover:text-primary">Location</a>
+                <a href="#contact" class="bg-primary text-white text-center py-3 rounded-xl hover:bg-secondary transition">Book Visit</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="bg-white py-12 lg:py-20 border-b border-slate-100 overflow-hidden">
+        <div class="container mx-auto px-6 max-w-7xl flex flex-col-reverse lg:flex-row items-center gap-12">
+            <div class="lg:w-1/2 text-center lg:text-left">
+                <div class="inline-block px-4 py-1.5 bg-purple-50 border border-purple-100 text-primary rounded-full text-[10px] font-extrabold uppercase tracking-widest mb-6">
+                    <i class="fa-solid fa-award mr-1" aria-hidden="true"></i> Speaker at American Diabetes Association 85
+                </div>
+                <h1 class="font-heading text-4xl lg:text-5xl xl:text-6xl font-extrabold text-secondary leading-tight mb-6">
+                    Advanced Care for <br><span class="text-primary underline decoration-slate-100 underline-offset-8">Diabetes &amp; Thyroid</span>
+                </h1>
+                <p class="text-slate-500 font-medium text-lg mb-8 leading-relaxed">
+                    Evidence-based metabolic care tailored to your goals. We focus on long-term control, lifestyle integration, and proactive screening—led by <strong class="text-slate-700">Dr. Arvind Kumar</strong> in Kalyani, West Bengal.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+                    <a href="#contact" class="bg-secondary text-white px-10 py-4 rounded-xl font-bold shadow-xl hover:bg-primary transition-all flex items-center justify-center gap-2">
+                        Book Consultation <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                    </a>
+                    <a href="https://maps.app.goo.gl/Khgrrf8i9qUHMy4q7" target="_blank" rel="noopener noreferrer" class="border-2 border-slate-200 text-slate-600 px-10 py-4 rounded-xl font-bold hover:bg-slate-50 transition flex items-center justify-center gap-2">
+                        Directions <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="lg:w-1/2 relative w-full max-w-xl mx-auto lg:max-w-none">
+                <div class="absolute inset-0 bg-gradient-to-tr from-purple-100 to-teal-50 rounded-[3rem] transform rotate-3 scale-105 -z-10" aria-hidden="true"></div>
+                <img src="assets/dr-arvind-kumar-clinic-hero.png"
+                     width="800"
+                     height="1000"
+                     class="rounded-[2.5rem] shadow-2xl border-8 border-white object-cover w-full max-h-[550px]"
+                     alt="Dr. Arvind Kumar speaking at the American Diabetes Association 85th Scientific Sessions">
+            </div>
+        </div>
+    </section>
+
+    <!-- CREDENTIALS BANNER -->
+    <section class="py-12 bg-gradient-to-r from-purple-50 to-teal-50" aria-label="Highlights">
+        <div class="container mx-auto px-6 max-w-6xl grid grid-cols-1 md:grid-cols-3 gap-8 text-center divide-y md:divide-y-0 md:divide-x divide-slate-200">
+            <div class="py-4 md:py-0">
+                <i class="fa-solid fa-bullhorn text-primary text-3xl mb-3" aria-hidden="true"></i>
+                <h2 class="font-heading font-bold text-secondary text-lg">Global Speaker</h2>
+                <p class="text-xs font-semibold text-slate-500 mt-2">American Diabetes Association</p>
+            </div>
+            <div class="py-4 md:py-0">
+                <i class="fa-solid fa-user-doctor text-primary text-3xl mb-3" aria-hidden="true"></i>
+                <h2 class="font-heading font-bold text-secondary text-lg">Expert Specialist</h2>
+                <p class="text-xs font-semibold text-slate-500 mt-2">Diabetology &amp; Endocrinology</p>
+            </div>
+            <div class="py-4 md:py-0">
+                <i class="fa-solid fa-heart-pulse text-primary text-3xl mb-3" aria-hidden="true"></i>
+                <h2 class="font-heading font-bold text-secondary text-lg">Comprehensive Care</h2>
+                <p class="text-xs font-semibold text-slate-500 mt-2">Holistic patient management</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="py-24 bg-white">
+        <div class="container mx-auto px-6 max-w-7xl">
+            <div class="grid lg:grid-cols-2 gap-14 items-center">
+                <div>
+                    <h2 class="text-primary font-bold text-xs uppercase tracking-[0.3em] mb-4">About the clinic</h2>
+                    <p class="font-heading text-3xl lg:text-4xl font-extrabold text-secondary mb-6">Care rooted in evidence, delivered with clarity</p>
+                    <p class="text-slate-600 leading-relaxed mb-4">
+                        <strong class="text-slate-800">Dr. Arvind Kumar</strong> leads a practice focused on diabetes, thyroid disorders, and metabolic health. Patients receive structured follow-up, practical lifestyle guidance, and treatment plans aligned with current international standards.
+                    </p>
+                    <p class="text-slate-600 leading-relaxed mb-6">
+                        His presence as a speaker at the <strong class="text-slate-800">American Diabetes Association 85th Scientific Sessions</strong> reflects a commitment to staying at the forefront of diabetes care—bringing that same rigour to consultations in <strong class="text-slate-800">Kalyani</strong> and the wider Kolkata metropolitan region.
+                    </p>
+                    <ul class="space-y-3 text-sm text-slate-600">
+                        <li class="flex gap-3"><i class="fa-solid fa-circle-check text-primary mt-0.5" aria-hidden="true"></i> Individualised plans for Type 1, Type 2, and gestational diabetes</li>
+                        <li class="flex gap-3"><i class="fa-solid fa-circle-check text-primary mt-0.5" aria-hidden="true"></i> Thyroid dysfunction, goitre, and metabolic risk assessment</li>
+                        <li class="flex gap-3"><i class="fa-solid fa-circle-check text-primary mt-0.5" aria-hidden="true"></i> Appointments to reduce wait times and ensure adequate consultation time</li>
+                    </ul>
+                </div>
+                <div class="bg-slate-50 rounded-[2rem] p-8 lg:p-10 border border-slate-100 shadow-sm">
+                    <h3 class="font-heading font-bold text-secondary text-xl mb-4">Clinic at a glance</h3>
+                    <dl class="space-y-4 text-sm">
+                        <div class="flex justify-between gap-4 border-b border-slate-200 pb-3">
+                            <dt class="font-semibold text-slate-700">Lead physician</dt>
+                            <dd class="text-slate-600 text-right">Dr. Arvind Kumar</dd>
+                        </div>
+                        <div class="flex justify-between gap-4 border-b border-slate-200 pb-3">
+                            <dt class="font-semibold text-slate-700">Focus</dt>
+                            <dd class="text-slate-600 text-right">Diabetes &amp; endocrine disorders</dd>
+                        </div>
+                        <div class="flex justify-between gap-4 border-b border-slate-200 pb-3">
+                            <dt class="font-semibold text-slate-700">Region served</dt>
+                            <dd class="text-slate-600 text-right">Kalyani, Nadia &amp; nearby areas</dd>
+                        </div>
+                        <div class="flex justify-between gap-4">
+                            <dt class="font-semibold text-slate-700">Map &amp; directions</dt>
+                            <dd class="text-right"><a href="https://maps.app.goo.gl/Khgrrf8i9qUHMy4q7" class="text-primary font-semibold hover:underline" target="_blank" rel="noopener noreferrer">Open in Google Maps</a></dd>
+                        </div>
+                    </dl>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section id="services" class="py-24 bg-slate-50">
+        <div class="container mx-auto px-6 max-w-7xl">
+            <div class="text-center mb-16">
+                <h2 class="text-primary font-bold text-xs uppercase tracking-[0.3em] mb-4">Clinical expertise</h2>
+                <p class="font-heading text-3xl lg:text-4xl font-extrabold text-secondary">Our specializations</p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="service-card bg-white p-10 rounded-3xl border border-slate-100 hover:border-primary transition-all duration-300 text-center shadow-sm hover:shadow-xl group">
+                    <div class="w-20 h-20 bg-slate-50 rounded-2xl shadow-sm flex items-center justify-center mx-auto mb-8 group-hover:bg-primary group-hover:text-white transition-colors">
+                        <i class="fa-solid fa-crutch text-3xl" aria-hidden="true"></i>
+                    </div>
+                    <h3 class="font-heading font-extrabold text-secondary mb-3 text-lg">Diabetes management</h3>
+                    <p class="text-sm text-slate-500 font-medium">Care for Type 1, Type 2, and gestational diabetes—including glucose monitoring strategies and medication optimisation.</p>
+                </div>
+
+                <div class="service-card bg-white p-10 rounded-3xl border border-slate-100 hover:border-secondary transition-all duration-300 text-center shadow-sm hover:shadow-xl group">
+                    <div class="w-20 h-20 bg-slate-50 rounded-2xl shadow-sm flex items-center justify-center mx-auto mb-8 group-hover:bg-secondary group-hover:text-white transition-colors">
+                        <i class="fa-solid fa-disease text-3xl" aria-hidden="true"></i>
+                    </div>
+                    <h3 class="font-heading font-extrabold text-secondary mb-3 text-lg">Thyroid disorders</h3>
+                    <p class="text-sm text-slate-500 font-medium">Evaluation and treatment for hypothyroidism, hyperthyroidism, nodules, and related symptoms.</p>
+                </div>
+
+                <div class="service-card bg-white p-10 rounded-3xl border border-slate-100 hover:border-primary transition-all duration-300 text-center shadow-sm hover:shadow-xl group sm:col-span-2 lg:col-span-1">
+                    <div class="w-20 h-20 bg-slate-50 rounded-2xl shadow-sm flex items-center justify-center mx-auto mb-8 group-hover:bg-primary group-hover:text-white transition-colors">
+                        <i class="fa-solid fa-weight-scale text-3xl" aria-hidden="true"></i>
+                    </div>
+                    <h3 class="font-heading font-extrabold text-secondary mb-3 text-lg">Metabolic syndrome</h3>
+                    <p class="text-sm text-slate-500 font-medium">Weight-related metabolic risk, dyslipidaemia, blood pressure coordination, and prevention-focused care.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CLINIC & GOOGLE MAPS SECTION -->
+    <section id="clinic" class="py-24 bg-white">
+        <div class="container mx-auto px-6 max-w-7xl">
+            <div class="bg-slate-50 rounded-[3rem] overflow-hidden shadow-xl border border-slate-200 flex flex-col lg:flex-row">
+                <div class="lg:w-5/12 p-12 lg:p-16 flex flex-col justify-center bg-white">
+                    <h2 class="text-primary font-bold text-xs uppercase tracking-[0.2em] mb-4">Visit us</h2>
+                    <p class="font-heading text-3xl font-extrabold text-secondary mb-6">Dr. Arvind Kumar Clinic</p>
+
+                    <div class="space-y-6 mb-10">
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 bg-purple-50 text-primary rounded-full flex items-center justify-center shrink-0" aria-hidden="true">
+                                <i class="fa-solid fa-map-pin text-xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-slate-900">Address</h3>
+                                <p class="text-sm text-slate-500 mt-1 leading-relaxed">
+                                    Kalyani City area, Kalyani, Nadia district<br>
+                                    West Bengal <strong>741251</strong>, India
+                                </p>
+                                <p class="text-xs text-slate-400 mt-2">Pin matches the official listing on <a href="https://maps.app.goo.gl/Khgrrf8i9qUHMy4q7" class="text-primary font-medium hover:underline" target="_blank" rel="noopener noreferrer">Google Maps</a>. Use the map for the exact door and routing.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 bg-teal-50 text-secondary rounded-full flex items-center justify-center shrink-0" aria-hidden="true">
+                                <i class="fa-solid fa-clock text-xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-slate-900">Consultation hours</h3>
+                                <p class="text-sm text-slate-500 mt-1">Monday – Saturday, 10:00 AM – 8:00 PM<br><span class="text-slate-400">By appointment</span></p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-col sm:flex-row gap-3">
+                        <a href="https://maps.app.goo.gl/Khgrrf8i9qUHMy4q7" target="_blank" rel="noopener noreferrer" class="flex-1 bg-secondary text-white text-center py-4 rounded-xl font-extrabold shadow-lg hover:bg-primary transition-all flex items-center justify-center gap-3">
+                            <i class="fa-solid fa-location-arrow" aria-hidden="true"></i> Navigate in Google Maps
+                        </a>
+                        <a href="#contact" class="flex-1 border-2 border-slate-200 text-slate-700 text-center py-4 rounded-xl font-bold hover:bg-slate-50 transition flex items-center justify-center gap-2">
+                            Book visit
+                        </a>
+                    </div>
+                </div>
+
+                <div class="lg:w-7/12 bg-slate-200 min-h-[400px] lg:min-h-[480px] relative">
+                    <iframe
+                        title="Dr. Arvind Kumar Clinic on Google Maps"
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3675.234!2d88.4651109!3d22.9684336!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39f895dd3b043d4b%3A0xe9584b967ecf763d!2sDr%20Arvind%20Kumar%20Clinic!5e0!3m2!1sen!2sin!4v1715000000000!5m2!1sen!2sin"
+                        class="absolute inset-0 w-full h-full border-0"
+                        allowfullscreen=""
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                    <a href="https://maps.app.goo.gl/Khgrrf8i9qUHMy4q7" target="_blank" rel="noopener noreferrer" class="absolute bottom-4 right-4 bg-white/95 text-secondary text-xs font-bold px-4 py-2 rounded-full shadow-lg hover:bg-white border border-slate-200">
+                        Open full map
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- APPOINTMENT SECTION -->
+    <section id="contact" class="py-24 bg-secondary">
+        <div class="container mx-auto px-6 max-w-5xl">
+            <div class="bg-white/5 rounded-[3rem] p-10 lg:p-16 border border-white/10 shadow-2xl backdrop-blur-sm">
+                <div class="text-center mb-12">
+                    <h2 class="font-heading text-3xl font-extrabold text-white mb-4">Request an appointment</h2>
+                    <p class="text-white/70">Share your details and the desk will call you to confirm a slot. For urgent matters, visit or call the clinic directly.</p>
+                </div>
+
+                <form class="space-y-6" action="#" method="post">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <label class="sr-only" for="pt-name">Patient full name</label>
+                        <input id="pt-name" name="name" type="text" placeholder="Patient full name *" required class="w-full bg-white/10 border border-white/20 rounded-2xl p-4 text-white placeholder:text-white/50 outline-none focus:border-primary transition">
+                        <label class="sr-only" for="pt-phone">Mobile number</label>
+                        <input id="pt-phone" name="phone" type="tel" placeholder="Mobile number *" required class="w-full bg-white/10 border border-white/20 rounded-2xl p-4 text-white placeholder:text-white/50 outline-none focus:border-primary transition">
+                    </div>
+                    <label class="sr-only" for="pt-concern">Primary concern</label>
+                    <select id="pt-concern" name="concern" class="w-full bg-white/10 border border-white/20 rounded-2xl p-4 text-white outline-none appearance-none">
+                        <option value="" disabled selected class="text-slate-900">Select primary concern</option>
+                        <option class="text-slate-900">Diabetes / high blood sugar</option>
+                        <option class="text-slate-900">Thyroid issues</option>
+                        <option class="text-slate-900">Weight / metabolic health</option>
+                        <option class="text-slate-900">General consultation</option>
+                    </select>
+
+                    <div class="flex flex-col sm:flex-row items-center gap-6">
+                        <div class="bg-white/20 px-8 py-4 rounded-xl font-mono text-white tracking-[0.4em] font-bold select-none" aria-hidden="true">
+                            ADA85
+                        </div>
+                        <label class="sr-only" for="pt-captcha">Enter captcha code</label>
+                        <input id="pt-captcha" name="captcha" type="text" placeholder="Enter captcha code" class="flex-1 w-full bg-white/10 border border-white/20 rounded-2xl p-4 text-white placeholder:text-white/50 outline-none focus:border-primary" autocomplete="off">
+                    </div>
+
+                    <button type="submit" class="w-full bg-white text-secondary py-5 rounded-2xl font-extrabold text-lg shadow-xl hover:bg-primary hover:text-white transition-all flex items-center justify-center gap-3">
+                        Submit request <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
+                    </button>
+                    <p class="text-center text-white/50 text-xs">This form is a demo layout—connect it to your practice management system or WhatsApp Business when you go live.</p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-dark text-slate-500 py-16">
+        <div class="container mx-auto px-6 max-w-7xl text-center">
+            <div class="w-16 h-16 bg-white/10 rounded-2xl flex items-center justify-center mx-auto mb-6 text-primary text-2xl" aria-hidden="true">
+                <i class="fa-solid fa-stethoscope"></i>
+            </div>
+            <p class="text-white font-heading font-extrabold text-xl mb-4">Dr. Arvind Kumar Clinic</p>
+            <p class="text-sm max-w-md mx-auto mb-6">Diabetes and endocrine care in Kalyani, West Bengal. Evidence-based treatment with a patient-first approach.</p>
+            <p class="text-xs text-slate-400 mb-8">
+                <a href="https://maps.app.goo.gl/Khgrrf8i9qUHMy4q7" class="hover:text-primary transition" target="_blank" rel="noopener noreferrer">Google Maps · Kalyani, WB 741251</a>
+            </p>
+
+            <div class="flex justify-center gap-4 text-white mb-12">
+                <a href="#" class="w-10 h-10 bg-white/5 rounded-full flex items-center justify-center hover:bg-primary transition" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#" class="w-10 h-10 bg-white/5 rounded-full flex items-center justify-center hover:bg-primary transition" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            </div>
+
+            <div class="pt-8 border-t border-white/5 text-[11px] font-bold tracking-widest uppercase">
+                © 2026 Dr. Arvind Kumar Clinic · All rights reserved
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        (function () {
+            var toggle = document.getElementById('nav-toggle');
+            var panel = document.getElementById('mobile-nav');
+            if (!toggle || !panel) return;
+            toggle.addEventListener('click', function () {
+                var open = panel.classList.toggle('hidden');
+                toggle.setAttribute('aria-expanded', open ? 'false' : 'true');
+            });
+            panel.querySelectorAll('.mobile-nav-link').forEach(function (link) {
+                link.addEventListener('click', function () {
+                    panel.classList.add('hidden');
+                    toggle.setAttribute('aria-expanded', 'false');
+                });
+            });
+        })();
+    </script>
+</body>
+</html>
